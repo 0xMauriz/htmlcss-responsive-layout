@@ -44,11 +44,22 @@ main {
 }
 
 .btn {
-    padding: 5px 15px;
+    padding: 10px 55px;
 }
 
 .social-networks {
-    
+    gap: 10px;
+}
+
+.ads {
+    display: flex;
+    margin: 45px auto;
+}
+
+.clearfix img {
+    width: 300px;
+    margin-right: 10px;
+    float: left;
 }
     
 }
@@ -57,10 +68,58 @@ main {
         Modalità desktop 992px
 **********************************/
 
-@media screen and (min-width: 992px) {
+@media screen and (min-width: 990px) {
 
-*{
-    display: none;
+.recipe-name {
+	display: flex;
+    width: 100%;
+    font-size: 40px;
+}
+
+.recipe-card {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.recipe-video {
+    width: 59%;
+}
+
+.recipe-info {
+    width: 39%;
+}
+
+.quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.quick-notes li {
+    width: 100%;
+    font-size: 17px;
+}
+
+.recipe-video {
+	height: 437px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    width: 18%;
+}
+
+.social-networks .label {
+	display: flex;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.fa-facebook, .fa-twitter, .fa-pinterest, .fa-youtube, .fa-instagram {
+    width: 18%;
+    font-size: 18px;
+    float: left;
 }
     
 }
