@@ -1,1 +1,50 @@
 /* Soluzione qui */
+
+/**********************************
+        Modalità tablet 765px
+**********************************/
+
+@media screen and (min-width: 765px) {
+
+#topbar{
+    width: 100%;
+	justify-content: flex-start;
+}
+
+main {
+    padding: 40px;
+}
+
+.recipe-title {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.recipe-origin {
+	display: flex;
+    margin-left: 12px;
+}
+
+.recipe-name {
+	display: flex;
+    width: 100%;
+    font-size: 30px;
+    flex-wrap: nowrap;
+}
+    
+}
+
+/**********************************
+        Modalità desktop 992px
+**********************************/
+
+@media screen and (min-width: 992px) {
+
+*{
+    display: none;
+}
+    
+}
+
+
